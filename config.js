@@ -62,7 +62,7 @@ window.SITE_CONFIG = {
   facebook: "https://www.facebook.com/roadmap.admissioncare",     // put your page link here
   email: "roadmap.admissioncare@gmail.com",
   phone: "01810084542",
-  aboutUs: "Roadmap is an admission preparation online platform dedicated to helping students achieve their admission goals through quality resources and guidance.",
+  aboutUs: "RoadMap is an admission preparation platform dedicated to helping students, to achieve their admission goals through quality resources and guidance.",
   footerLinks: [
     { text: "Courses", url: "#courses" },
     { text: "Publications", url: "#publications" },
