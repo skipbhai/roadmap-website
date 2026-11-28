@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoadMap – BUP & JU Admission Care</title>
+<meta name="description" content="Admission preparation courses and publications for BUP & JU aspirants.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><img id="headerLogo" class="logo" alt="RoadMap" width="300" height="103"><p class="tagline" id="tagline"></p></header>
+
+<main>
+  <section class="hero">
+    <h1 id="heroTitle"></h1>
+    <p id="heroText"></p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#courses" id="btnCourses"></a>
+      <a class="btn btn-ghost" href="#publications" id="btnBooks"></a>
+    </div>
+  </section>
+
+  <section class="section" id="courses">
+    <h2 id="coursesTitle"></h2><p class="sub" id="coursesSub"></p>
+    <div class="grid grid-courses" id="courseGrid"></div>
+  </section>
+
+  <section class="section" id="publications">
+    <h2 id="booksTitle"></h2><p class="sub" id="booksSub"></p>
+    <div class="grid grid-books" id="bookGrid"></div>
+  </section>
+
+  <section class="section community">
+    <div class="community-box">
+      <h2 id="communityTitle"></h2><p id="communityText"></p>
+      <a class="btn btn-light" id="communityBtn" target="_blank" rel="noopener"></a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div><img id="footerLogo" class="logo-footer" alt="RoadMap" width="200" height="70"><p id="aboutText"></p></div>
+    <div><h3>Contact</h3><ul id="contactList"></ul></div>
+    <div><h3>Important Links</h3><ul id="footerLinks"></ul></div>
+  </div>
+  <p class="copy" id="copyright"></p>
+</footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
